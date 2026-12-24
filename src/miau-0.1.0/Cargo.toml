@@ -1,0 +1,8 @@
+[package]
+name = "miau"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand="0.10.5"
+dirs="7.0.0"
